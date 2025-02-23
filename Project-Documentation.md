@@ -66,7 +66,7 @@ To contribute:
 4. **Submit a pull request.**
 
 ## License
-Specify the open-source license used (e.g., MIT, GPL, Apache-2.0).
+Specify the open-source license used (e.g., MIT).
 
 ## Contact
 For any queries or support:
