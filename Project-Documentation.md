@@ -58,16 +58,15 @@ Specify the open-source license used (e.g., MIT, GPL, Apache-2.0).
 
 For any queries or support:
 
-GitHub: [https://github.com/sahil-verma-9696]
-[https://github.com/sonal-verma-4397]
-[https://github.com/Muskangautam8933]
-[https://github.com/sahil-verma-9696]
+GitHub: [(https://github.com/sahil-verma-9696)]
+        [(https://github.com/sonal-verma-4397)]
+        [(https://github.com/Muskangautam8933)]
+        [https://github.com/VanshNigam])
 
-
-Email: [sahils.verma.1000@gmail.com,
-sonalv308@gmail.com,
-muskangautam7064@gmail.com,
-vanshnigam8081432513@gmail.com]
+Email: 1.sahils.verma.1000@gmail.com
+       2.sonalv308@gmail.com
+       3.muskangautam7064@gmail.com
+       4.vanshnigam8081432513@gmail.com
 
 
 
