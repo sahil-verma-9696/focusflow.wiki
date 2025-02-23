@@ -1,4 +1,4 @@
-# Project Name
+[license](./LICENSE)# Project Name
 
 ## FocusFlow
 
